@@ -50,11 +50,13 @@ temp/
 *.csv
 *.json
 
-# Keep docs and config JSON if intentionally committed
+# Keep required tracked data/docs/config files
 !README.md
 !STREAMLIT_GUIDE.md
 !docs/**
 !config/*.json
+!data/
+!data/category_training_data.csv
 
 # OS
 .DS_Store

@@ -1,0 +1,73 @@
+description,category
+Paid to Swiggy,Dining
+Swiggy food order,Dining
+Zomato dinner payment,Dining
+Restaurant dinner bill,Dining
+Cafe coffee and snacks,Dining
+Starbucks Coffee,Dining
+McDonald burger meal,Dining
+Pizza delivery,Dining
+Uber ride,Transportation
+Uber ride downtown,Transportation
+Ola cab booking,Transportation
+Rapido bike ride,Transportation
+Metro card recharge,Transportation
+Fuel station payment,Transportation
+Parking fee,Transportation
+Train ticket booking,Transportation
+Whole Foods groceries,Groceries
+Big Bazaar grocery shopping,Groceries
+DMart monthly groceries,Groceries
+Reliance fresh vegetables,Groceries
+Supermarket food purchase,Groceries
+Walmart grocery run,Groceries
+Costco household groceries,Groceries
+Fresh fruits and milk,Groceries
+Electricity bill payment,Utilities
+Water bill paid,Utilities
+Internet broadband bill,Utilities
+Mobile phone recharge,Utilities
+Airtel postpaid bill,Utilities
+Jio fiber bill,Utilities
+Gas bill payment,Utilities
+Power utility payment,Utilities
+Netflix subscription,Entertainment
+Spotify monthly plan,Entertainment
+Movie ticket booking,Entertainment
+PVR cinema tickets,Entertainment
+Concert pass purchase,Entertainment
+Gaming subscription,Entertainment
+Disney streaming payment,Entertainment
+BookMyShow movie,Entertainment
+Apollo pharmacy medicine,Healthcare
+Doctor consultation fee,Healthcare
+Hospital bill payment,Healthcare
+Clinic appointment,Healthcare
+Dental treatment fee,Healthcare
+Medical insurance premium,Healthcare
+CVS prescription,Healthcare
+Health checkup package,Healthcare
+Amazon purchase electronics,Shopping
+Flipkart mobile order,Shopping
+Myntra clothing purchase,Shopping
+Online shopping order,Shopping
+Mall retail purchase,Shopping
+Best Buy electronics,Shopping
+Nike shoes purchase,Shopping
+Zara clothing store,Shopping
+Monthly rent payment,Housing
+Apartment lease payment,Housing
+Home loan EMI,Housing
+Mortgage payment,Housing
+Property maintenance charge,Housing
+House repair materials,Housing
+Landlord rent transfer,Housing
+Home Depot repair supplies,Housing
+Salary credited,Income
+Monthly salary deposit,Income
+Paycheck received,Income
+Freelance payment received,Income
+Refund credited,Income
+Reimbursement received,Income
+Bank interest credit,Income
+UPI transfer received,Income
